@@ -1,0 +1,7 @@
+{
+  "name": "Nasiye AI - Saaxiibka Farxadda",
+  "description": "App qurux badan oo loogu talagalay inuu ka farxiyo qof kasta oo murugeysan, isagoo bixinaya talooyin, kaftan, iyo wehel naxariis leh.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
